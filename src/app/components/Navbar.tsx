@@ -7,14 +7,18 @@ import Link from "next/link";
 
 export default function Navbar() {
   return (
-    <nav className="py-10 flex items-center self-center">
-      <Link href="/">
-        <Image src={Logo} alt="Logo" width={300} height={300}  />
-      </Link>
+   <nav className="p-10 flex items-center self-center justify-between">
+    <Link href="/">
+     <Image src={Logo} alt="Logo" width={300} height={300} />
+    </Link>
 
-      <div>
-        <CreativeBtn text="Certification" link="/Certificate" />
-      </div>
-    </nav>
+    <div>
+     <CreativeBtn text="Projects" link="/project" />
+    </div>
+
+    <div>
+     <CreativeBtn text="Certification" link="/Certificate" />
+    </div>
+   </nav>
   );
 }

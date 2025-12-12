@@ -15,7 +15,7 @@ export default function HeroSection() {
         </h1>
         <p className="max-w-4xl mx-auto text-lg text-gray-300">
           {
-            "I'm a passionate Full-Stack Developer with expertise in React, Next.js, and React Native. Currently in the third year of a B.Tech in Computer Science and Engineering (CSE), dedicated to building scalable, intelligent, and user-friendly applications."
+            "Innovative Full Stack Developer skilled in React, Next.js, TypeScript, Node.js, Strapi, and MongoDB. Experienced in building scalable, responsive applications and integrating modern headless CMS solutions. Adept in both frontend and backend development, with a strong focus on performance, clean architecture, and user experience. Passionate about delivering high-quality solutions using modern frameworks, REST APIs, and Agile practices."
           }
         </p>
         <Link
@@ -28,7 +28,7 @@ export default function HeroSection() {
       </div>
       <div className="flex flex-col items-center justify-center">
         <Link
-          href="https://drive.google.com/file/d/1RJMPBYqUvMQI5rnb3t9oWcftbvsLTtWl/view?usp=drive_link"
+          href="https://drive.google.com/file/d/1i2ZxblDrdOHEzd_f7bEmmXVqibjsngBW/view?usp=sharing"
           target="_blank"
         >
           <button

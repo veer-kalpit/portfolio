@@ -3,57 +3,70 @@ import React from "react";
 import Title from "./Title";
 import { HoverEffect } from "@/components/ui/card-hover-effect";
 import {
-  SiCss3,
-  SiGit,
-  SiHtml5,
-  SiJavascript,
-  SiNextdotjs,
-  SiReact,
-  SiTailwindcss,
-  SiTypescript,
+ SiCss3,
+ SiGit,
+ SiHtml5,
+ SiJavascript,
+ SiNextdotjs,
+ SiReact,
+ SiTailwindcss,
+ SiExpress,
+ SiTypescript,
+ SiMongodb,
 } from "react-icons/si";
-import { FaFigma } from "react-icons/fa";
+import {FaFigma, FaNode } from "react-icons/fa";
 
 
 export default function Skills() {
   const skills = [
-    {
-      text: "React",
-      Icon: SiReact,
-    },
-    {
-      text: "Next.js",
-      Icon: SiNextdotjs,
-    },
-    {
-      text: "Tailwind",
-      Icon: SiTailwindcss,
-    },
-    {
-      text: "Git",
-      Icon: SiGit,
-    },
-    {
-      text: "HTML",
-      Icon: SiHtml5,
-    },
-    {
-      text: "CSS",
-      Icon: SiCss3,
-    },
-    {
-      text: "JavaScript",
-      Icon: SiJavascript,
-    },
-    {
-      text: "TypeScript",
-      Icon: SiTypescript,
-    },
-    {
-      text: "Figma",
-      Icon: FaFigma,
-    },
-    
+   {
+    text: "React",
+    Icon: SiReact,
+   },
+   {
+    text: "Node.js",
+    Icon: FaNode,
+   },
+   {
+    text: "Next.js",
+    Icon: SiNextdotjs,
+   },
+   {
+    text: "Express.js",
+    Icon: SiExpress,
+   },
+   {
+    text: "MongoDB",
+    Icon: SiMongodb,
+   },
+   {
+    text: "Tailwind",
+    Icon: SiTailwindcss,
+   },
+   {
+    text: "Git",
+    Icon: SiGit,
+   },
+   {
+    text: "HTML",
+    Icon: SiHtml5,
+   },
+   {
+    text: "CSS",
+    Icon: SiCss3,
+   },
+   {
+    text: "JavaScript",
+    Icon: SiJavascript,
+   },
+   {
+    text: "TypeScript",
+    Icon: SiTypescript,
+   },
+   {
+    text: "Figma",
+    Icon: FaFigma,
+   },
   ];
 
   return (
